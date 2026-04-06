@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../DbTraining"
+		},
+		{
+			"name": "UsoGeneral",
+			"path": "../UsoGeneral"
+		}
+	],
+	"settings": {
+		"github-enterprise.uri": "https://garage.altia.es"
+	}
+}
